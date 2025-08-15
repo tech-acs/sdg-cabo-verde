@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2009,A,0,Employment definition: Including subsistence workers,LFS - Continuous Multi-Objective Survey Employment and Labor Market Statistics,IC_GEN_MGTL,132,F,Y_GE15,PT,2025-03-15T00:00:00,2019,28.68
+2015,A,0,Employment definition: Including subsistence workers,LFS - Continuous Multi-Objective Survey Employment and Labor Market Statistics,IC_GEN_MGTL,132,F,Y_GE15,PT,2025-03-15T00:00:00,2019,42.3
+2017,A,0,Employment definition: Including subsistence workers,LFS - Continuous Multi-Objective Survey Employment and Labor Market Statistics,IC_GEN_MGTL,132,F,Y_GE15,PT,2025-03-15T00:00:00,2019,43.81
+2018,A,0,Employment definition: Including subsistence workers,LFS - Continuous Multi-Objective Survey Employment and Labor Market Statistics,IC_GEN_MGTL,132,F,Y_GE15,PT,2025-03-15T00:00:00,2019,42.52
+2019,A,0,Employment definition: Including subsistence workers,LFS - Continuous Multi-Objective Survey Employment and Labor Market Statistics,IC_GEN_MGTL,132,F,Y_GE15,PT,2025-03-15T00:00:00,2019,46.04
+2009,U,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Continuous Multi-Objective Survey Employment and Labor Market Statistics,IC_GEN_MGTN,132,F,Y_GE15,PT,2025-03-15T00:00:00,2009,28.98

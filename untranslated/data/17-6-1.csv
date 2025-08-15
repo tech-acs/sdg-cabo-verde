@@ -1,0 +1,73 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.05904
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.19315
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.36965
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.77249
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,1.47201
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.16778
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.15251
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,4.17091
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.87788
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,4.1392
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.72341
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.23345
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.03207
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.92322
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.04958
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.93928
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,4.82611
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,5.90962
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,6.56769
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,None,PER_100_POP,2025-03-03T00:00:00,2023,,7.23009
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2014,,1.3845
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2014,,1.35441
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2016,,0.65572
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2016,,2.369
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2016,,1.39756
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2016,,0.81923
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.69116
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.83589
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.21284
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.92322
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,3.04958
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,3.93928
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,4.82611
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,5.90962
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,6.56769
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,132,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,7.23009
+2004,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",283.0
+2005,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",937.0
+2006,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",1814.0
+2007,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",3833.0
+2008,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",7380.0
+2009,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",10972.0
+2010,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",16071.0
+2011,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",21332.0
+2012,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",19853.0
+2013,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",21202.0
+2014,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",19076.0
+2015,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",16568.0
+2016,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",15541.0
+2017,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",14993.0
+2018,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",15657.0
+2019,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",20252.0
+2020,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",24839.0
+2021,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",30532.0
+2022,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",34135.0
+2023,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,None,NUMBER,2025-03-24T00:00:00,2023,"Rectification du valeur de l'année 2019, avec: DSL (16347); Radio(2719) et FTTh/B (1186).",37765.0
+2012,A,0,Agencia Nacional das Comunicaçoes,IT_NET_BBNDN,132,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2014,,7088.0
+2014,A,0,Agencia Nacional das Comunicaçoes,IT_NET_BBNDN,132,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2014,,6939.0
+2012,A,0,Agência Reguladora Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2016,,3357.0
+2014,A,0,Agência Reguladora Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2016,,12137.0
+2015,A,0,Agência Reguladora Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2016,,7161.0
+2016,A,0,Agência Reguladora Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2016,,4199.0
+2012,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,8658.0
+2015,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,9407.0
+2016,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,11342.0
+2017,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,14993.0
+2018,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,15657.0
+2019,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,20252.0
+2020,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,24839.0
+2021,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,30532.0
+2022,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,34135.0
+2023,A,0,Agência de Regulação Multissetorial da Economia - ARME,IT_NET_BBNDN,132,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,37765.0

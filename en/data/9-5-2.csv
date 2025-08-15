@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2001,A,0,Excluding Business enterprise;Excluding Private non-profit,Source: Regional Publication Data extracted on 25 February 2025.,GB_POP_SCIERD,132,PER_1000000_POP,2025-03-05T00:00:00,2014,98.50987
+2002,A,0,Excluding Business enterprise;Excluding Private non-profit,Source: Regional Publication Data extracted on 25 February 2025.,GB_POP_SCIERD,132,PER_1000000_POP,2025-03-05T00:00:00,2014,129.37196
+2011,A,0,Excluding Business enterprise;Excluding Private non-profit,Source: Regional Publication Data extracted on 25 February 2025.,GB_POP_SCIERD,132,PER_1000000_POP,2025-03-05T00:00:00,2014,48.91143
+2014,A,0,Excluding Business enterprise;Excluding Private non-profit,Source: Regional Publication Data extracted on 25 February 2025.,GB_POP_SCIERD,132,PER_1000000_POP,2025-03-05T00:00:00,2014,124.92558

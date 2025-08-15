@@ -1,0 +1,114 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,URBANISATION,EDUCATION_LEV,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2017,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_AGP_CPRA,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,,0.78535
+2020,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_AGP_CPRA,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,,1.07656
+2017,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_AGP_CPRA,132,None,R,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,This data point is NOT APPLICABLE for the submitting nation.,0.0
+2020,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_AGP_CPRA,132,None,R,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,This data point is NOT APPLICABLE for the submitting nation.,1.18809
+2017,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_AGP_CPRA,132,None,U,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,This data point is NOT APPLICABLE for the submitting nation.,0.0
+2020,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_AGP_CPRA,132,None,U,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,This data point is NOT APPLICABLE for the submitting nation.,1.00254
+2017,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_ALP_CPLR,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,,0.83702
+2020,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_ALP_CPLR,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,,0.75841
+2020,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_ALP_CPLR,132,F,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,,0.84837
+2020,A,0,"Cape Verde STEPS Noncommunicable Disease Risk Factor Survey, 2020. The survey collected data on educational attainment for age 15 and above. Data extracted on 25 February 2025.",SE_ALP_CPLR,132,M,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2020,,0.69056
+2019,A,0,INSTITUTO NACIONAL DE ESTATISTICA,SE_GPI_ICTS,132,None,None,None,SKILL_ICTATCH,RO,2025-03-14T00:00:00,2019,Aged 10 and older.,0.852
+2019,A,0,INSTITUTO NACIONAL DE ESTATISTICA,SE_GPI_ICTS,132,None,None,None,SKILL_ICTCDV,RO,2025-03-14T00:00:00,2019,Aged 10 and older.,0.588
+2019,A,0,INSTITUTO NACIONAL DE ESTATISTICA,SE_GPI_ICTS,132,None,None,None,SKILL_ICTCPT,RO,2025-03-14T00:00:00,2019,Aged 10 and older.,0.881
+2019,A,0,INSTITUTO NACIONAL DE ESTATISTICA,SE_GPI_ICTS,132,None,None,None,SKILL_ICTPST,RO,2025-03-14T00:00:00,2019,Aged 10 and older.,0.84
+2019,A,0,INSTITUTO NACIONAL DE ESTATISTICA,SE_GPI_ICTS,132,None,None,None,SKILL_ICTSFWR,RO,2025-03-14T00:00:00,2019,Aged 10 and older.,0.395
+2019,A,0,INSTITUTO NACIONAL DE ESTATISTICA,SE_GPI_ICTS,132,None,None,None,SKILL_ICTSSHT,RO,2025-03-14T00:00:00,2019,Aged 10 and older.,0.564
+2001,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.0943
+2002,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03421
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03857
+2004,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.07852
+2005,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03218
+2006,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.04965
+2007,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.05013
+2008,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.01036
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03623
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03954
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.01943
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03836
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.01172
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.04961
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.01915
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.04118
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.04052
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.03257
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.02986
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_PTNPRE,132,None,None,None,None,RO,2025-03-05T00:00:00,2020,,1.05623
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.08798
+2004,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.07774
+2005,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.08416
+2007,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.02696
+2008,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.01308
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.04425
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.06983
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.05749
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.07275
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.06519
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.03847
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.02609
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,0.99904
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.07332
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,AGG_2_3,None,RO,2025-03-05T00:00:00,2021,,1.02898
+2002,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2004,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2005,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2006,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2007,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2008,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_02,None,RO,2025-03-05T00:00:00,2020,,2.0
+2002,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,0.99261
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.16792
+2004,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.15164
+2005,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.12826
+2006,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.08355
+2007,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.07802
+2008,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.07336
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.0685
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.04903
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.03956
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.03659
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.01121
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.00761
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.01172
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.02464
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.00656
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.0
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_1,None,RO,2025-03-05T00:00:00,2021,,1.00886
+2007,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.08927
+2008,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.05429
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.10214
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.1557
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.11032
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.14799
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.03645
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.02864
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,0.94541
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.03166
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_2,None,RO,2025-03-05T00:00:00,2021,,1.03155
+2002,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2003,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2004,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2005,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2007,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2008,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2010,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.0
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.04086
+2018,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.02269
+2019,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.07802
+2020,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.12427
+2021,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_GPI_TCAQ,132,None,None,ISCED11_3,None,RO,2025-03-05T00:00:00,2021,,1.02546

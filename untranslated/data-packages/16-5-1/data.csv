@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2013,A,0,Global Corruption Barrometer,IU_COR_BRIB,132,None,PT,2025-03-26T00:00:00,2019,The data source is Transparency International's Global Corruption Barometer. The data were not provided by the Member State.,1.5
+2014,A,0,Global Corruption Barrometer,IU_COR_BRIB,132,None,PT,2025-03-26T00:00:00,2019,The data source is Transparency International's Global Corruption Barometer. The data were not provided by the Member State.,2.0
+2016,A,0,Global Corruption Barrometer,IU_COR_BRIB,132,None,PT,2025-03-26T00:00:00,2019,The data source is Transparency International's Global Corruption Barometer. The data were not provided by the Member State.,1.2
+2019,A,0,Global Corruption Barrometer,IU_COR_BRIB,132,None,PT,2025-03-26T00:00:00,2019,The data source is Transparency International's Global Corruption Barometer. The data were not provided by the Member State.,8.0
+2016,A,0,National Statistical Office,IU_COR_BRIB,132,F,PT,2025-03-26T00:00:00,2016,,0.9
+2016,A,0,National Statistical Office,IU_COR_BRIB,132,M,PT,2025-03-26T00:00:00,2016,,1.6

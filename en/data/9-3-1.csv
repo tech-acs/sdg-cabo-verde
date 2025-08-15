@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,Number of employees in small-scale industries  1-19,Institut National de la Statistique,NV_IND_SSIS,132,ISIC4_C,PT,2025-03-26T00:00:00,2021,22.86
+2020,A,0,Number of employees in small-scale industries  1-19,Institut National de la Statistique,NV_IND_SSIS,132,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.15
+2021,A,0,Number of employees in small-scale industries  1-19,Institut National de la Statistique,NV_IND_SSIS,132,ISIC4_C,PT,2025-03-26T00:00:00,2021,17.69
+2019,A,0,Number of employees in small-scale industries  1-19,Institut National de la Statistique,NV_IND_SSIS_NC,132,ISIC4_C,PT,2025-03-26T00:00:00,2021,22.86
+2020,A,0,Number of employees in small-scale industries  1-19,Institut National de la Statistique,NV_IND_SSIS_NC,132,ISIC4_C,PT,2025-03-26T00:00:00,2021,10.15
+2021,A,0,Number of employees in small-scale industries  1-19,Institut National de la Statistique,NV_IND_SSIS_NC,132,ISIC4_C,PT,2025-03-26T00:00:00,2021,17.69

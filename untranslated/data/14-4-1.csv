@@ -1,0 +1,2 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2018,Q,0,The indicator is based on FAO SDG 14.4.1 questionnaire Field B3.2: Current stock status. here using 13 stocks with 76.9% unknown status. The questionnaire passed level 1 but not level 2 Quality Assurance. The calculated indicator cannot be disseminated because of very low reliability.,Food and Agriculture Organization of the United Nations (FAO),ER_H2O_FWTL,132,PT,2025-07-09T00:00:00,2021,50.0

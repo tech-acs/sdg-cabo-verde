@@ -1,0 +1,10 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHY_ASLT,132,None,PT,2025-03-26T00:00:00,2016,3.6
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHY_ASLT,132,F,PT,2025-03-26T00:00:00,2016,3.1
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHY_ASLT,132,M,PT,2025-03-26T00:00:00,2016,4.0
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHYL,132,None,PT,2025-03-26T00:00:00,2016,5.4
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHYL,132,F,PT,2025-03-26T00:00:00,2016,4.5
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHYL,132,M,PT,2025-03-26T00:00:00,2016,6.3
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_ROBB,132,None,PT,2025-03-26T00:00:00,2016,2.3
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_ROBB,132,F,PT,2025-03-26T00:00:00,2016,1.6
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_ROBB,132,M,PT,2025-03-26T00:00:00,2016,3.1
